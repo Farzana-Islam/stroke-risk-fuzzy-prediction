@@ -22,7 +22,7 @@ on 500 clinical records. The system uses 32 fuzzy if-then rules derived from
 - Farzana Islam et al. (2017). Potential risk factor analysis and risk prediction 
   system for stroke using fuzzy logic. Springer AISC, Vol. 573.
 - Farzana Islam (2018). A fuzzy logic based predictive model for early detection 
-  of stroke. UbiComp 2018 (Poster).
+  of stroke. UbiComp 2018.
 - Farzana Islam & Rashedur M. Rahman (2026). Data Mining Techniques and 
   Fuzzy Logic to Build a Risk Prediction System for Stroke. IJAIP.
 
@@ -44,7 +44,7 @@ Please cite as follows
   year={2017},
   organization={Springer}
 }
-```bibtex
+
 @article{islam2026data,
   title={Data mining techniques and fuzzy logic to build a risk prediction system for stroke},
   author={Islam, Farzana and Rahman, Rashedur M},
@@ -54,7 +54,7 @@ Please cite as follows
   pages={19--39},
   year={2026}
 }
-```bibtex
+
 @inproceedings{islam2018fuzzy,
   title={A fuzzy logic based predictive model for early detection of stroke},
   author={Islam, Farzana},
