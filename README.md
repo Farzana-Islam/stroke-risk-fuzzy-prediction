@@ -48,11 +48,12 @@ Please cite as follows
 @article{islam2026data,
   title={Data mining techniques and fuzzy logic to build a risk prediction system for stroke},
   author={Islam, Farzana and Rahman, Rashedur M},
-  journal={International Journal},
+  journal={International Journal of Advanced Intelligence Paradigms},
   volume={31},
   number={1/2},
   pages={19--39},
-  year={2026}
+  year={2026},
+  url={https://doi.org/10.1504/IJAIP.2026.154542}
 }
 
 @inproceedings{islam2018fuzzy,
